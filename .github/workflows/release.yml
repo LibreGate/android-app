@@ -310,8 +310,15 @@ jobs:
           CERT_SHA256: ${{ vars.RELEASE_CERT_SHA256 }}
         run: |
           set -euo pipefail
-          if [[ ! "$CERT_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
+          if [[ -z "$CERT_SHA256" ]]; then
             echo "::error::Переменная RELEASE_CERT_SHA256 не задана — сверить сертификат подписи не с чем"
+            exit 1
+          fi
+          # openssl и keytool печатают отпечаток заглавными через двоеточие, apksigner — строчными слитно
+          CERT_SHA256="${CERT_SHA256//:/}"
+          CERT_SHA256="${CERT_SHA256,,}"
+          if [[ ! "$CERT_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
+            echo "::error::Неверный формат RELEASE_CERT_SHA256: нужен отпечаток SHA-256 — 64 hex-символа, можно с двоеточиями, регистр не важен"
             exit 1
           fi
           BT="$ANDROID_HOME/build-tools/$BUILD_TOOLS"
