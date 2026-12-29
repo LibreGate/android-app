@@ -276,7 +276,7 @@ func TestRequestIsPadded(t *testing.T) {
 		OS:    "android",
 		OSVer: "15",
 		Model: "Pixel 8 Pro (полное имя устройства)",
-		UA:    "ClodClash/0.0.10 (Android)",
+		UA:    "LibreGateConnect/0.0.10 (Android)",
 	}, 1786500000)
 	if err != nil {
 		t.Fatal(err)

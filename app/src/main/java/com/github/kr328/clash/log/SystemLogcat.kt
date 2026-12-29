@@ -12,7 +12,7 @@ object SystemLogcat {
         "Go",
         "DEBUG",
         "AndroidRuntime",
-        "ClodClash",
+        "LibreGateConnect",
         "LwIP",
     )
 

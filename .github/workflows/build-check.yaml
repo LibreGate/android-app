@@ -166,7 +166,7 @@ jobs:
 
       # Поведение экранов на Robolectric: свайп вкладок, доступность строк
       # серверов. Только классы *Test — класс Screenshots снимает картинки для
-      # сайта и в проверку не входит
+      # README и в проверку не входит
       - name: Screen tests
         id: screen-tests
         if: success()
@@ -230,7 +230,7 @@ jobs:
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         if: ${{ success() }}
         with:
-          name: clodclash-debug-arm64-v8a
+          name: libregate-connect-debug-arm64-v8a
           if-no-files-found: error
           path: |
             app/build/outputs/apk/standard/debug/*.apk
@@ -244,7 +244,7 @@ jobs:
         uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
         if: ${{ success() }}
         with:
-          name: clodclash-merged-manifest-debug
+          name: libregate-connect-merged-manifest-debug
           if-no-files-found: error
           retention-days: 7
           path: |

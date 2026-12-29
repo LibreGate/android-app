@@ -42,13 +42,6 @@ fun HelpScreen(
                 modifier = Modifier.padding(horizontal = 18.dp, vertical = 8.dp),
             )
 
-            SectionHeader(stringResource(R.string.document))
-            LinkRow(
-                title = stringResource(R.string.clod_docs),
-                url = stringResource(R.string.clod_docs_url),
-                onAction = onAction,
-            )
-
             SectionHeader(stringResource(R.string.sources))
             LinkRow(
                 title = stringResource(R.string.clash_meta_core),

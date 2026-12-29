@@ -86,5 +86,5 @@ func subscribeLogcat(remote unsafe.Pointer) {
 		}
 	})
 
-	log.Infoln("[APP] ClodClash %s, logcat level: %s", app.VersionName(), log.Level().String())
+	log.Infoln("[APP] LibreGateConnect %s, logcat level: %s", app.VersionName(), log.Level().String())
 }

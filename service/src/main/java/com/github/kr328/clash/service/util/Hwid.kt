@@ -10,7 +10,7 @@ import com.github.kr328.clash.core.Clash
 import com.github.kr328.clash.service.store.ServiceStore
 import java.util.UUID
 
-private const val HWID_SALT = "clod-clash"
+private const val HWID_SALT = "libregate-connect"
 
 private const val HWID_HEX_LEN = 32
 

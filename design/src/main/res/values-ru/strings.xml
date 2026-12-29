@@ -173,7 +173,6 @@
     <string name="import_from_clipboard">Импорт из буфера обмена</string>
     <string name="export_to_clipboard">Экспорт в буфер обмена</string>
 
-    <string name="document">Документация</string>
     <string name="sources">Исходный код</string>
     <string name="clash_meta_core">Ядро Clod Core</string>
 
@@ -215,7 +214,7 @@
 
     <string name="close">Закрыть</string>
     <string name="clod_back">Назад</string>
-    <string name="clod_shortcut_control_activity">Ярлык Clod Clash</string>
+    <string name="clod_shortcut_control_activity">Ярлык LibreGate Connect</string>
     <string name="clod_external_control_title">Разрешить внешнее управление</string>
     <string name="clod_external_control_summary">Другие приложения смогут включать и выключать туннель — для автоматизации вроде Tasker. Свои ярлыки, плитка в шторке и виджет работают в любом случае.</string>
     <string name="clod_service_unavailable">Фоновая служба не отвечает. Попробуйте ещё раз, а если повторяется — откройте приложение заново</string>
@@ -226,8 +225,6 @@
     <string name="invalid_log_file">Недопустимый файл журнала</string>
     <string name="unable_to_start_vpn">Система не открыла запрос разрешения на VPN. Попробуйте ещё раз</string>
 
-    <string name="clod_docs">Документация Clod Clash</string>
-    <string name="clod_docs_url">https://mrvibecodic.github.io/clod-clash-android/ru/docs</string>
 
     <string name="meta_features">Функции ядра</string>
     <string name="unified_delay">Унифицированная задержка</string>
@@ -251,8 +248,8 @@
     <string name="geofile_imported">%1$s загружен</string>
     <string name="geofile_after_reconnect">Ядро возьмёт его после переподключения</string>
     <string name="external_control_activity">Внешнее управление</string>
-    <string name="external_control_started">Clod Clash включён</string>
-    <string name="external_control_stopped">Clod Clash выключен</string>
+    <string name="external_control_started">LibreGate Connect включён</string>
+    <string name="external_control_stopped">LibreGate Connect выключен</string>
     <string name="force_dns_mapping">Принудительное сопоставление DNS</string>
     <string name="parse_pure_ip">Разбирать чистый IP</string>
     <string name="override_destination">Подменять назначение</string>
@@ -332,7 +329,7 @@
     <string name="clod_sub_not_selected">Подписка не выбрана</string>
     <string name="clod_no_subscriptions_hint">Добавьте ссылку на подписку — её выдаёт провайдер.</string>
     <string name="clod_section_connection">Подключение</string>
-    <string name="clod_help_notice">Clod Clash — свободное приложение. Поддержку по самой подписке оказывает тот, кто выдал вам ссылку, а не мы.</string>
+    <string name="clod_help_notice">LibreGate Connect — свободное приложение. По вопросам подписки обращайтесь в поддержку LibreGate.</string>
     <string name="allow_ipv6">Разрешить IPv6</string>
     <string name="allow_ipv6_summary">Пропускать трафик IPv6 через VPN</string>
     <string name="tun_stack_mode">Сетевой стек</string>
@@ -510,7 +507,7 @@
     <string name="clod_update_notify_channel">Обновления приложения</string>
     <string name="clod_update_notify_stable">Доступна версия %1$s</string>
     <string name="clod_update_notify_prerelease">Доступна тестовая версия %1$s</string>
-    <string name="clod_update_notify_text">Откройте Clod Clash, чтобы обновиться</string>
+    <string name="clod_update_notify_text">Откройте LibreGate Connect, чтобы обновиться</string>
     <string name="clod_delay_unavailable">Ни один сервер не ответил на проверку</string>
     <!-- clod:freeze — значок-снежинка рядом с пингом -->
     <string name="clod_freeze_title">Сервер не прошёл автоматическую проверку</string>

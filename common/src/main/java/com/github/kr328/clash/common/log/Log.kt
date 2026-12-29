@@ -4,7 +4,7 @@ import com.github.kr328.clash.common.BuildConfig
 import com.github.kr328.clash.common.util.Redact
 
 object Log {
-    private const val TAG = "ClodClash"
+    private const val TAG = "LibreGateConnect"
 
     fun i(message: String, throwable: Throwable? = null) =
         android.util.Log.i(TAG, compose(message, throwable))

@@ -2,9 +2,9 @@
 
 Languages: **English** · [Русский](./PRIVACY_POLICY.ru.md)
 
-Effective: 14 October 2026. Applies to Clod Clash for Android.
+Effective: 29 December 2026. Applies to LibreGate Connect for Android.
 
-Clod Clash is an open source VPN client. It is provided free of charge and as is.
+LibreGate Connect is an open source VPN client based on Clod Clash. It is provided free of charge and as is.
 
 The app has no accounts of its own, shows no advertising, and contains no analytics or
 crash-reporting code. Everything described below covers the requests this app makes itself.
@@ -98,9 +98,9 @@ crash-reporting code. Everything described below covers the requests this app ma
     on its own, the app leaves the section as written.
 *   **To the update and routing-data endpoints.** Checking for an app update (also in the
     background every 3 hours while update notifications are on), downloading an update
-    package (GitHub, `Mrvibecodic/clod-clash-android`), fetching routing databases
+    package (GitHub, `LibreGate/android-app`), fetching routing databases
     (GeoIP, GeoSite, ASN — by default from GitHub, `MetaCubeX/meta-rules-dat`) and loading a
-    provider logo send only a standard `User-Agent` of the form `ClodClash/<version> (Android)`. No
+    provider logo send only a standard `User-Agent` of the form `LibreGateConnect/<version> (Android)`. No
     device headers and no identifier are attached to these requests.
 *   **Through the tunnel itself.** While the VPN is on, application traffic goes to the proxy
     servers listed in your subscription. The app does not inspect, store or forward that
@@ -136,10 +136,10 @@ The app requests no camera, location, contacts or microphone access.
 
 **Who is responsible for the data**
 
-The authors of Clod Clash do not receive, store or process the personal data of users and are
+The authors of LibreGate Connect do not receive, store or process the personal data of users and are
 therefore not the controller (operator) of it. The data that leaves your device goes to:
 
-*   your subscription provider — it is the controller for the subscription requests, device
+*   your subscription provider (LibreGate, if LibreGate issued the subscription) — it is the controller for the subscription requests, device
     values and quality reports it receives, and its own privacy policy governs how long it
     keeps them, what it uses them for and how you can exercise your rights;
 *   the third parties named above (Google, Cloudflare, Quad9, ipify, GitHub, your network
