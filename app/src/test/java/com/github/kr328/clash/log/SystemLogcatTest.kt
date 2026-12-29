@@ -10,13 +10,13 @@ class SystemLogcatTest {
             "--------- beginning of main",
             "E Go      : panic: Get \"https://panel.example.com/sub/abcdef?token=SECRET\": dial tcp",
             "E AndroidRuntime: java.io.IOException: https://panel.example.com/sub?token=SECRET",
-            "I ClodClash: App version: versionName = 1",
+            "I LibreGateConnect: App version: versionName = 1",
         )
 
         val expected = listOf(
             "E Go      : panic: Get \"https://panel.example.com/***\": dial tcp",
             "E AndroidRuntime: java.io.IOException: https://panel.example.com/***",
-            "I ClodClash: App version: versionName = 1",
+            "I LibreGateConnect: App version: versionName = 1",
         ).joinToString("\n")
 
         assertEquals(expected, SystemLogcat.render(lines))

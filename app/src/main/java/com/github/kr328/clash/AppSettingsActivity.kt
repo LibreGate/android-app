@@ -405,6 +405,6 @@ class AppSettingsActivity : BaseActivity<AppSettingsDesign>(), Behavior {
     private companion object {
         private const val BACKUP_VERSION = 1
         private const val BACKUP_MAX_BYTES = 1024 * 1024
-        private const val BACKUP_FILE_NAME = "clodclash-subscriptions.json"
+        private const val BACKUP_FILE_NAME = "libregate-connect-subscriptions.json"
     }
 }

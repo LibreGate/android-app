@@ -172,7 +172,7 @@ object GroupIcons {
             context.packageManager.getPackageInfo(context.packageName, 0).versionName
         }.getOrNull().orEmpty()
 
-        val value = "ClodClash/$version (Android)"
+        val value = "LibreGateConnect/$version (Android)"
 
         if (version.isNotEmpty()) {
             agent = value

@@ -1,4 +1,4 @@
-rootProject.name = "ClodClashAndroid"
+rootProject.name = "LibreGateConnect"
 
 include(":app")
 include(":core")

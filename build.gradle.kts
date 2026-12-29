@@ -61,7 +61,7 @@ subprojects {
         defaultConfig {
             if (isApp) {
                 val customApplicationId = queryConfigProperty("custom.application.id") as? String?
-                applicationId = customApplicationId.takeIf { it?.isNotBlank() == true } ?: "io.clodclash.app"
+                applicationId = customApplicationId.takeIf { it?.isNotBlank() == true } ?: "com.libregate.connect"
             }
 
             project.name.let { name ->
@@ -88,7 +88,7 @@ subprojects {
             if (!isApp) {
                 consumerProguardFiles("consumer-rules.pro")
             } else {
-                setProperty("archivesBaseName", "clodclash-$versionName")
+                setProperty("archivesBaseName", "libregate-connect-$versionName")
             }
         }
 
@@ -114,8 +114,8 @@ subprojects {
                 isDefault = true
                 dimension = flavorDimensionList[0]
 
-                resValue("string", "launch_name", "Clod Clash")
-                resValue("string", "application_name", "Clod Clash")
+                resValue("string", "launch_name", "LibreGate Connect")
+                resValue("string", "application_name", "LibreGate Connect")
             }
         }
 

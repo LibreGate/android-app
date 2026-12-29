@@ -90,7 +90,7 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
 
-                <data android:scheme="clodclash"/>
+                <data android:scheme="libregate"/>
             </intent-filter>
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />

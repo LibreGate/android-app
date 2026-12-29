@@ -187,10 +187,9 @@
     <string name="import_from_clipboard">Import from clipboard</string>
     <string name="export_to_clipboard">Export to clipboard</string>
 
-    <string name="document">Documentation</string>
     <string name="sources">Sources</string>
     <string name="clash_meta_core">Clod Core</string>
-    <string name="meta_github_url" translatable="false">https://github.com/Mrvibecodic/clod-clash-android</string>
+    <string name="meta_github_url" translatable="false">https://github.com/LibreGate/android-app</string>
     <string name="clash_meta_core_url" translatable="false">https://github.com/Mrvibecodic/clod-core</string>
 
     <string name="clod_section_notifications">Notifications</string>
@@ -239,7 +238,7 @@
 
     <string name="close">Close</string>
     <string name="clod_back">Back</string>
-    <string name="clod_shortcut_control_activity">Clod Clash shortcut</string>
+    <string name="clod_shortcut_control_activity">LibreGate Connect shortcut</string>
     <string name="clod_external_control_title">Allow external control</string>
     <string name="clod_external_control_summary">Let other apps turn the tunnel on and off — for automation such as Tasker. Own shortcuts, the quick tile and the widget work regardless.</string>
     <string name="clod_service_unavailable">The background service is not responding. Try again; if it keeps happening, reopen the app</string>
@@ -250,8 +249,6 @@
     <string name="invalid_log_file">Invalid log file</string>
     <string name="unable_to_start_vpn">The system did not open the VPN permission request. Try again</string>
 
-    <string name="clod_docs">Clod Clash documentation</string>
-    <string name="clod_docs_url">https://mrvibecodic.github.io/clod-clash-android/en/docs</string>
 
     <string name="meta_features">Core features</string>
     <string name="unified_delay">Unified delay</string>
@@ -287,8 +284,8 @@
     <string name="geofile_imported">%1$s imported</string>
     <string name="geofile_after_reconnect">The core will use it after reconnecting</string>
     <string name="external_control_activity">External control</string>
-    <string name="external_control_started">Clod Clash is on</string>
-    <string name="external_control_stopped">Clod Clash is off</string>
+    <string name="external_control_started">LibreGate Connect is on</string>
+    <string name="external_control_stopped">LibreGate Connect is off</string>
 
     <string name="hide_app_icon_title">Hide app icon</string>
     <string name="hide_app_icon_desc">Hide the app icon from the launcher. Afterwards open the app by pressing and holding its quick settings tile</string>
@@ -377,7 +374,7 @@
     <string name="clod_sub_not_selected">No subscription selected</string>
     <string name="clod_no_subscriptions_hint">Add a subscription link — your provider issues it.</string>
     <string name="clod_section_connection">Connection</string>
-    <string name="clod_help_notice">Clod Clash is free software. Support for the subscription itself comes from whoever issued you the link — not from us.</string>
+    <string name="clod_help_notice">LibreGate Connect is free software. For questions about your subscription, contact LibreGate support.</string>
     <string name="clod_setting_needs_stop">Available only while the tunnel is off</string>
     <string name="clod_interval_by_panel">Set by the provider; changes with the next update</string>
     <string name="clod_name_empty_shows">Empty — “%1$s” is shown</string>
@@ -521,7 +518,7 @@
     <string name="clod_update_notify_channel">App updates</string>
     <string name="clod_update_notify_stable">Version %1$s is available</string>
     <string name="clod_update_notify_prerelease">Test version %1$s is available</string>
-    <string name="clod_update_notify_text">Open Clod Clash to update</string>
+    <string name="clod_update_notify_text">Open LibreGate Connect to update</string>
     <string name="clod_delay_unavailable">No server responded to the delay test</string>
     <!-- clod:freeze — the “cut off” mark next to the ping -->
     <string name="clod_freeze_title">This server failed the automatic check</string>

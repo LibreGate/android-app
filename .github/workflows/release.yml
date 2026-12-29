@@ -141,7 +141,7 @@ jobs:
 
           id=$(gh api -X POST "repos/${{ github.repository }}/releases" \
             -f tag_name="$TAG" \
-            -f name="Clod Clash для Android $TAG" \
+            -f name="LibreGate Connect для Android $TAG" \
             -f body="Черновик — наполняется сборкой." \
             -F draft=true -F prerelease=$PRERELEASE --jq .id)
           echo "release_id=$id" >> "$GITHUB_OUTPUT"
@@ -307,9 +307,20 @@ jobs:
 
       - name: Проверить подпись
         env:
-          CERT_SHA256: aa3ac63121c7f6dcbc62bbbe0c372b1ceaef9ba86bf6d96eae99c6c840d3c62c
+          CERT_SHA256: ${{ vars.RELEASE_CERT_SHA256 }}
         run: |
           set -euo pipefail
+          if [[ -z "$CERT_SHA256" ]]; then
+            echo "::error::Переменная RELEASE_CERT_SHA256 не задана — сверить сертификат подписи не с чем"
+            exit 1
+          fi
+          # openssl и keytool печатают отпечаток заглавными через двоеточие, apksigner — строчными слитно
+          CERT_SHA256="${CERT_SHA256//:/}"
+          CERT_SHA256="${CERT_SHA256,,}"
+          if [[ ! "$CERT_SHA256" =~ ^[0-9a-f]{64}$ ]]; then
+            echo "::error::Неверный формат RELEASE_CERT_SHA256: нужен отпечаток SHA-256 — 64 hex-символа, можно с двоеточиями, регистр не важен"
+            exit 1
+          fi
           BT="$ANDROID_HOME/build-tools/$BUILD_TOOLS"
           for apk in signed/*.apk; do
             out=$("$BT/apksigner" verify -v --print-certs "$apk")
@@ -338,8 +349,8 @@ jobs:
             for candidate in arm64-v8a armeabi-v7a x86_64; do
               if [[ "$name" == *"-$candidate-"* ]]; then abi="$candidate"; break; fi
             done
-            cp "$apk" "dist/clodclash-$abi.apk"
-            echo "$abi clodclash-$abi.apk" >> dist/abis.txt
+            cp "$apk" "dist/libregate-connect-$abi.apk"
+            echo "$abi libregate-connect-$abi.apk" >> dist/abis.txt
           done
           cd dist && sha256sum *.apk > SHA256SUMS.txt && cat SHA256SUMS.txt abis.txt
 
@@ -481,11 +492,6 @@ jobs:
             "Служебный релиз: latest.json самой свежей сборки, включая предварительные. Не скачивайте отсюда APK.")
           put_manifest "$pre"
           echo "latest.json разложен в updater-prerelease"
-
-          legacy=$(ensure_release updater-nightly "Манифест предварительных сборок для старых версий" \
-            "Служебный релиз для сборок до 0.1.18, которые ищут манифест здесь. Не скачивайте отсюда APK.")
-          put_manifest "$legacy"
-          echo "latest.json разложен в updater-nightly"
 
           if [[ "$VERSION" == *-* ]]; then
             echo "Версия $VERSION предварительная — updater не трогаем"

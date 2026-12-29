@@ -83,7 +83,7 @@ const (
 )
 
 func userAgent() string {
-	return "ClodClash/" + app.VersionName() + " (Android)"
+	return "LibreGateConnect/" + app.VersionName() + " (Android)"
 }
 
 func subscriptionHeaders(device bool) http.Header {

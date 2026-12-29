@@ -5,8 +5,8 @@
     <string name="clod_tun_revoked">Разрешение на VPN забрало другое приложение или система — туннель закрыт, трафик идёт мимо него. Подключитесь снова, когда другой VPN будет выключен</string>
     <string name="clod_profile_load_failed">Не удалось применить подписку «%1$s»: %2$s. Продолжает работать «%3$s». Проверьте свои правки в переопределении, если они есть</string>
     <string name="clod_profile_reload_failed">Не удалось применить подписку «%1$s»: %2$s. Продолжает работать прежняя конфигурация. Проверьте свои правки в переопределении, если они есть</string>
-    <string name="clod_start_failed">Clod Clash не удалось запустить</string>
-    <string name="clod_stopped_title">Clod Clash остановлен</string>
+    <string name="clod_start_failed">LibreGate Connect не удалось запустить</string>
+    <string name="clod_stopped_title">LibreGate Connect остановлен</string>
     <string name="clod_tun_lost">VPN-подключение несколько раз подряд пропадало, поэтому туннель остановлен. Подключитесь снова</string>
     <string name="clod_tun_establish_rejected">Система не дала создать туннель. Попробуйте подключиться ещё раз</string>
     <string name="clod_crash_loop">Система перезапустила службу %1$d раза подряд. Автоперезапуск приостановлен — откройте приложение и подключитесь снова</string>
@@ -48,7 +48,7 @@
     <string name="clod_update_cause_clock">Часы устройства сильно расходятся, и провайдер отклонил запрос. Поставьте дату и время автоматически и попробуйте снова</string>
     <string name="clod_update_cause_mismatch">Ответ провайдера не прошёл проверку защищённого канала. Попробуйте ещё раз; если повторяется — адрес могли подменить</string>
     <string name="clod_update_cause_silent">Сервер провайдера не отвечает</string>
-    <string name="clod_update_cause_bad_answer">Провайдер ответил не тем, что понимает защищённый канал: по адресу не подписка Clod Clash или канал там не поддерживается</string>
+    <string name="clod_update_cause_bad_answer">Провайдер ответил не тем, что понимает защищённый канал: по адресу не подписка LibreGate Connect или канал там не поддерживается</string>
     <string name="clod_update_cause_not_delivered">Адрес ответил, но не подпиской: пришёл пустой ответ или веб-страница. Проверьте ссылку; если она верна — спросите провайдера</string>
     <string name="clod_update_cause_no_servers">В подписке нет ни серверов, ни наборов серверов. Так выглядит истёкшая подписка или исчерпанный трафик — спросите провайдера</string>
     <string name="clod_update_cause_too_large">Ответ слишком большой для подписки и не был принят</string>

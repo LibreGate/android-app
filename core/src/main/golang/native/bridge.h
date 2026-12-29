@@ -5,7 +5,7 @@
 #include <malloc.h>
 #include <android/log.h>
 
-#define TAG "ClodClash"
+#define TAG "LibreGateConnect"
 
 typedef const char *c_string;
 

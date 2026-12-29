@@ -31,9 +31,9 @@ object Updater {
     fun apkFile(context: Context): File = File(context.cacheDir, "update.apk")
 
     private const val MANIFEST_RELEASE =
-        "https://github.com/Mrvibecodic/clod-clash-android/releases/download/updater/latest.json"
+        "https://github.com/LibreGate/android-app/releases/download/updater/latest.json"
     private const val MANIFEST_PRERELEASE =
-        "https://github.com/Mrvibecodic/clod-clash-android/releases/download/updater-prerelease/latest.json"
+        "https://github.com/LibreGate/android-app/releases/download/updater-prerelease/latest.json"
 
     private const val CONNECT_TIMEOUT = 15_000
     private const val READ_TIMEOUT = 30_000
@@ -335,5 +335,5 @@ object Updater {
         digest.digest().joinToString("") { "%02x".format(it) }
     }
 
-    val USER_AGENT: String = "ClodClash/" + BuildConfig.VERSION_NAME + " (Android)"
+    val USER_AGENT: String = "LibreGateConnect/" + BuildConfig.VERSION_NAME + " (Android)"
 }
